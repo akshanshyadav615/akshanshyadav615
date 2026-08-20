@@ -32,16 +32,6 @@
 | **Ecommerce-react-frontend** | React, JavaScript, CSS | A modern, responsive e-commerce web interface. |
 | **Stack-Queue & DSA** | C++ | Implementation of foundational data structures and algorithm problems. |
 | **FSD-sem-3** | HTML, CSS, JavaScript | Full-stack web development coursework and practical builds. |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akshanshyadav615&show_icons=true&theme=tokyonight&hide_border=true" alt="Akshansh's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshanshyadav615&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
 ---
 
 ### 📫 Connect With Me
