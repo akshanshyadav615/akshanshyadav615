@@ -32,6 +32,30 @@
 | **Ecommerce-react-frontend** | React, JavaScript, CSS | A modern, responsive e-commerce web interface. |
 | **Stack-Queue & DSA** | C++ | Implementation of foundational data structures and algorithm problems. |
 | **FSD-sem-3** | HTML, CSS, JavaScript | Full-stack web development coursework and practical builds. |
+
+# Data Structure & Memory Visualizer
+
+A interactive C++ desktop application built with **SFML** that graphically demonstrates memory operations and range queries in real-time. 
+
+This project decouples logical algorithms from the rendering engine using an **Event Queue** architecture, allowing frame-by-frame progression of data structure states at a user-defined animation speed.
+
+---
+
+## 🚀 Features
+
+### 1. Singly Linked List Memory Visualizer
+* **Dynamic Pointer Manipulations**: Visualizes pointer connections, splits, and re-links during node insertion and deletion (Head, Tail, and Index).
+* **Heap Memory Analysis**: Simulates dynamic allocation (`malloc`) and deallocation (`free`) of nodes with visual highlights (Green for active, Red for freed memory) and simulated hexadecimal memory addresses (e.g. `0x00F83C`).
+* **Interactive Spacing Layout**: Dynamically recalculates node coordinates and animates them sliding smoothly into their correct positions.
+
+### 2. Range Query Comparison Visualizer
+* **Array vs. Segment Tree**: Side-by-side execution showing the performance difference between a flat array scan ($O(N)$) and a Segment Tree query ($O(\log N)$).
+* **Segment Boundaries**: Node colors update in real-time based on overlap checks:
+  * 🟢 **Green**: Segment completely inside the query range (sums the value and returns).
+  * 🔴 **Red**: Segment completely outside the query range (rejected).
+  * 🟡 **Yellow**: Segment partially overlapping (branches recursively into left and right children).
+* **Real-time Performance Metrics**: Displays the number of database/array access operations executed to visually demonstrate efficiency.
+
 ---
 
 ### 📫 Connect With Me
